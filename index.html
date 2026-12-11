@@ -64,6 +64,15 @@
 			<h2 data-lang-en="Featured Projects" data-lang-fr="Projets Phares">Featured Projects</h2>
 			<div class="row">
 				<article class="col-6 col-12-xsmall work-item">
+					<a href="#" class="image fit thumb" onclick="openGallery('combolens', 0); return false;">
+						<img src="media/thumbs/combolens.jpg" alt="ComboLens" />
+					</a>
+					<h3><a href="https://github.com/kaierhyeh/ComboLens" target="_blank">ComboLens <i
+								class="fa fa-external-link-alt" style="font-size: 0.7em; opacity: 0.6;"></i></a></h3>
+					<p data-lang-en="A real-time Android match-3 route solver built with Kotlin, Jetpack Compose, and a C++17 NDK engine. Combines 25-point HSV/1D-EMD board recognition with a Stratified Beam Search solver (Manhattan distance heuristics &amp; lexicographic goal ranking) to compute Top-5 routes under 1.8s, featuring a floating overlay, pie-sector radial menus, and zero-permission BYOA icon import." data-lang-fr="Un solveur de trajectoires en temps réel sur Android conçu en Kotlin, Jetpack Compose et C++17 (NDK). Associe la reconnaissance de plateau HSV/1D-EMD à un moteur Stratified Beam Search (heuristique de Manhattan) calculant le Top-5 des chemins en moins de 1,8 s, avec overlay flottant, roues radiales sectorielles et import d'icônes sans permission.">A real-time Android match-3 route solver built with Kotlin, Jetpack Compose, and a C++17 NDK engine. Combines 25-point HSV/1D-EMD board recognition with a Stratified Beam Search solver (Manhattan distance heuristics &amp; lexicographic goal ranking) to compute Top-5 routes under 1.8s, featuring a floating overlay, pie-sector radial menus, and zero-permission BYOA icon import.</p>
+					<p><strong>Tech:</strong> Kotlin, Jetpack Compose, C++17 (NDK/JNI), Stratified Beam Search, Computer Vision (HSV/1D-EMD), Android Accessibility API</p>
+				</article>
+				<article class="col-6 col-12-xsmall work-item">
 					<a href="#" class="image fit thumb" onclick="openGallery('dslr', 0); return false;">
 						<img src="media/thumbs/dslr.png" alt="DSLR" />
 					</a>
@@ -265,6 +274,12 @@
 
 	<script>
 		var galleries = {
+			'combolens': [
+				{ type: 'image', src: 'media/fulls/combolens/01_live_overlay.jpg', caption: 'ComboLens — Live Floating Overlay, Smooth Gradient Route & Top-5 Segmented Result Card' },
+				{ type: 'image', src: 'media/fulls/combolens/02_radial_wheel_editor.jpg', caption: 'ComboLens — Custom Board Editor with 10-Sector Pie Radial Wheel & Segmented Palette' },
+				{ type: 'image', src: 'media/fulls/combolens/03_main_ui_dark.jpg', caption: 'ComboLens — Material 3 Main Interface (Dark Mode, Presets & Custom BYOA Icons)' },
+				{ type: 'image', src: 'media/fulls/combolens/04_main_ui_light.jpg', caption: 'ComboLens — Trilingual Support (ZH / JA / EN) & Light Mode Theme' }
+			],
 			'dslr': [
 				{ type: 'image', src: 'media/fulls/dslr/bonus info.png', caption: 'DSLR — Comprehensive Benchmark: Optimizers, L2 Regularization & Early Stopping' },
 				{ type: 'image', src: 'media/fulls/dslr/optimizers compare.png', caption: 'DSLR — Learning Curves: 5 Gradient Descent Optimizers Convergence Dynamics' },
