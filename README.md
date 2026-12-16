@@ -23,7 +23,7 @@ python3 -m http.server 8000
 - ✅ HTML5 UP Strata 模板配置
 - ✅ 個人資訊填寫（姓名、郵箱、GitHub、LinkedIn）
 - ✅ École 42 與跨領域背景介紹（環境工程、天體物理、AI 與資安）
-- ✅ 專案列表（共 12 個精選專案）
+- ✅ 專案列表（共 13 個精選專案）
 
 ### 2. 設計風格
 - ✅ **棕色主題**配色方案
@@ -47,7 +47,7 @@ python3 -m http.server 8000
 - ✅ **完整翻譯**：
   - Header 介紹
   - 關於我的內容（3 段）
-  - 所有 12 個專案描述
+  - 所有 13 個專案描述
   - 聯絡表單與按鈕文字
 
 ### 4. 專案圖片與影片畫廊（Custom Lightbox）
@@ -56,9 +56,10 @@ python3 -m http.server 8000
   - 支援鍵盤左右方向鍵 (`ArrowLeft` / `ArrowRight`) 與 `Escape` 關閉
   - 單張媒體自動隱藏左右切換箭頭，多張媒體顯示頁數計數器
   - 遮罩顏色：`rgba(40, 85, 94, 0.88)`（深青綠色）
-- ✅ **所有 12 個專案媒體皆已完備**：
+- ✅ **所有 13 個專案媒體皆已完備**：
   | 專案 | 狀態 | 媒體內容 | 備註 |
   |------|------|---------|------|
+  | **MusicRoom** | ✅ 完成 | 5 張圖片 | `index.png`, `playlist.png`, `events.png`, `profile.png`, `vote.jpg` |
   | **Leaffliction** | ✅ 完成 | 6 張圖片 | `transformation.png`, `result.png`, `augmentation.png`, `distribution1.png`, `distribution2.png`, `transformation_data.png` |
   | **ComboLens** | ✅ 完成 | 4 張圖片 | `01_live_overlay.jpg`, `02_radial_wheel_editor.jpg`, `03_main_ui_dark.jpg`, `04_main_ui_light.jpg` |
   | **DSLR** | ✅ 完成 | 4 張圖片 | `bonus info.png`, `optimizers compare.png`, `histogram.png`, `pair plot.png` |
@@ -110,7 +111,7 @@ python3 -m http.server 8000
 ## 🚀 部署檢查清單
 
 ### 部署前確認
-- [x] 所有專案縮圖與畫廊媒體已上傳（12/12 完成）
+- [x] 所有專案縮圖與畫廊媒體已上傳（13/13 完成）
 - [ ] Formspree Form ID 已設定
 - [x] 測試所有 GitHub 專案連結
 - [x] 測試英法雙語切換
@@ -122,7 +123,7 @@ python3 -m http.server 8000
 
 ```
 /home/kyeh/portfolio/
-├── index.html                          ✅ 主頁面（含 12 個專案與自訂 Lightbox）
+├── index.html                          ✅ 主頁面（含 13 個專案與自訂 Lightbox）
 ├── assets/
 │   ├── css/
 │   │   ├── main.css                    ✅ 棕色主題樣式
@@ -142,6 +143,7 @@ python3 -m http.server 8000
 │   ├── bg.jpg                          ✅ Header 背景
 │   ├── photo de 42.jpg                 ✅ 個人頭像
 │   ├── fulls/                          ✅ Lightbox 完整媒體（圖片 + 影片）
+│   │   ├── musicroom/                  ✅ 5 張圖片
 │   │   ├── leaf/                       ✅ 6 張圖片
 │   │   ├── combolens/                  ✅ 4 張圖片
 │   │   ├── dslr/                       ✅ 4 張圖片
@@ -154,7 +156,8 @@ python3 -m http.server 8000
 │   │   ├── minishell/                  ✅ 2 張圖片
 │   │   ├── inception/                  ✅ 2 張圖片
 │   │   └── philo/                      ✅ 2 張圖片
-│   └── thumbs/                         ✅ 12 個專案縮圖
+│   └── thumbs/                         ✅ 13 個專案縮圖
+│       ├── musicroom.png
 │       ├── leaffliction.png
 │       ├── combolens.jpg
 │       ├── dslr.png
@@ -203,7 +206,11 @@ python3 -m http.server 8000
 ## 📝 開發筆記
 
 ### 2026-12-16 更新
-1. ✅ **新增 Leaffliction 專案展示**
+1. ✅ **新增 MusicRoom 專案展示**
+   - 加入 `MusicRoom — Real-Time Music Sync` 專案卡片（連結至 `https://github.com/kaierhyeh/music-room`）
+   - 撰寫英/法雙語專案介紹（Go 1.25 / Echo + PostgreSQL 16 `sqlc`/`pgx` + React Native / Expo 跨平台協作音樂平台、`k6` 壓測 ≥ 1,500 並發 WebSocket 投票 0% 錯誤、分數索引 + 混合鎖無衝突歌單排序、地理／時間圍欄、OAuth 2.0 PKCE 安全驗證與離線 Outbox 同步）
+   - 產製縮圖 `media/thumbs/musicroom.png` 並註冊 `media/fulls/musicroom/`（5 張圖片）Lightbox 畫廊
+2. ✅ **新增 Leaffliction 專案展示**
    - 加入 `Leaffliction — Plant Disease CV` 專案卡片（連結至 `https://github.com/kaierhyeh/Leaffliction`）
    - 撰寫英/法雙語專案介紹（端到端 Python 電腦視覺與自訂 PyTorch CNN 植物葉片病害分類流程、95.15% 驗證準確率／1,442 張未見測試圖、零資料洩漏、9 種自訂影像增強、PlantCV CIE-LAB 多核心表型分析與自包含模型推論）
    - 產製縮圖 `media/thumbs/leaffliction.png` 並註冊 `media/fulls/leaf/`（6 張圖片）Lightbox 畫廊
@@ -236,7 +243,7 @@ python3 -m http.server 8000
 - **設計優化：** 100% ✅
 - **語言功能：** 100% ✅
 - **代碼清理：** 100% ✅
-- **專案圖片/影片：** 100% ✅ (12/12 完成)
+- **專案圖片/影片：** 100% ✅ (13/13 完成)
 - **表單設定：** 0% ⏳ (待註冊 Formspree)
 - **部署準備：** 95% ✅
 

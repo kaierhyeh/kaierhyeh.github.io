@@ -53,6 +53,15 @@
 			<h2 data-lang-en="Featured Projects" data-lang-fr="Projets Phares">Featured Projects</h2>
 			<div class="row">
 				<article class="col-6 col-12-xsmall work-item">
+					<a href="#" class="image fit thumb" onclick="openGallery('musicroom', 0); return false;">
+						<img src="media/thumbs/musicroom.png" alt="MusicRoom" />
+					</a>
+					<h3><a href="https://github.com/kaierhyeh/music-room" target="_blank">MusicRoom — Real-Time Music Sync <i
+								class="fa fa-external-link-alt" style="font-size: 0.7em; opacity: 0.6;"></i></a></h3>
+					<p data-lang-en="A full-stack collaborative music platform built with Go, PostgreSQL (sqlc/pgx), and React Native / Expo (Android, iOS, Web), verified up to ≥1,500 concurrent WebSocket voters with 0% errors. Features conflict-free playlist reordering (fractional indexing + hybrid locking), geo/time-fenced rooms, OAuth 2.0 PKCE security, and offline-first outbox sync." data-lang-fr="Une plateforme musicale collaborative full-stack développée en Go, PostgreSQL (sqlc/pgx) et React Native / Expo (Android, iOS, Web), validée jusqu'à ≥ 1 500 votants WebSocket simultanés sans erreur (0 %). Inclut réorganisation de playlists sans conflit (indexation fractionnaire + verrouillage hybride), salles géo-temporisées, sécurité OAuth 2.0 PKCE et synchronisation hors ligne.">A full-stack collaborative music platform built with Go, PostgreSQL (sqlc/pgx), and React Native / Expo (Android, iOS, Web), verified up to ≥1,500 concurrent WebSocket voters with 0% errors. Features conflict-free playlist reordering (fractional indexing + hybrid locking), geo/time-fenced rooms, OAuth 2.0 PKCE security, and offline-first outbox sync.</p>
+					<p><strong>Tech:</strong> Go 1.25 (Echo), PostgreSQL 16 (sqlc/pgx), WebSocket, React Native / Expo, TypeScript, Docker, k6</p>
+				</article>
+				<article class="col-6 col-12-xsmall work-item">
 					<a href="#" class="image fit thumb" onclick="openGallery('leaffliction', 0); return false;">
 						<img src="media/thumbs/leaffliction.png" alt="Leaffliction" />
 					</a>
@@ -260,6 +269,13 @@
 
 	<script>
 		var galleries = {
+			'musicroom': [
+				{ type: 'image', src: 'media/fulls/musicroom/index.png', caption: 'MusicRoom — Retro Terminal Auth (Email Verification & Google OAuth 2.0 PKCE)' },
+				{ type: 'image', src: 'media/fulls/musicroom/playlist.png', caption: 'MusicRoom — Responsive Web: Collaborative Versioned Playlist & Track Reordering' },
+				{ type: 'image', src: 'media/fulls/musicroom/events.png', caption: 'MusicRoom — Events Hub (Open, Geo/Time-Fenced Rooms & Nearby Proximity Alerts)' },
+				{ type: 'image', src: 'media/fulls/musicroom/profile.png', caption: 'MusicRoom — User Profile, Premium Tier Access & Server Configuration' },
+				{ type: 'image', src: 'media/fulls/musicroom/vote.jpg', caption: 'MusicRoom — Mobile App (Android / Expo): Live Event Voting & 30s Audio Preview' }
+			],
 			'leaffliction': [
 				{ type: 'image', src: 'media/fulls/leaf/transformation.png', caption: 'Leaffliction — CIE-LAB Leaf Segmentation & Disease Phenotyping (PlantCV)' },
 				{ type: 'image', src: 'media/fulls/leaf/result.png', caption: 'Leaffliction — Zero-Leakage Validation Benchmark (95.15% on 1,442 Unseen Images)' },
