@@ -210,7 +210,7 @@ python3 -m http.server 8000
 
 ### 2026-11-10 更新
 1. ✅ **新增 DSLR 專案展示**
-   - 加入 `DSLR` 專案卡片（連結至 `https://github.com/kaierhyeh/dslr`）
+   - 加入 `DSLR` 專案卡片（連結至 `https://github.com/kaierhyeh/DataScienceLogisticRegression`）
    - 撰寫英/法雙語專案介紹（從零打造的描述性統計、EDA 視覺化、One-vs-All 邏輯回歸、L2 正則化、Early Stopping 與 5 種梯度下降優化器，`>98%` 準確率）
    - 配置 `media/thumbs/dslr.png` 與 `media/fulls/dslr/`（4 張圖表）Lightbox 畫廊
 
