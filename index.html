@@ -64,6 +64,15 @@
 			<h2 data-lang-en="Featured Projects" data-lang-fr="Projets Phares">Featured Projects</h2>
 			<div class="row">
 				<article class="col-6 col-12-xsmall work-item">
+					<a href="#" class="image fit thumb" onclick="openGallery('leaffliction', 0); return false;">
+						<img src="media/thumbs/leaffliction.png" alt="Leaffliction" />
+					</a>
+					<h3><a href="https://github.com/kaierhyeh/Leaffliction" target="_blank">Leaffliction — Plant Disease CV <i
+								class="fa fa-external-link-alt" style="font-size: 0.7em; opacity: 0.6;"></i></a></h3>
+					<p data-lang-en="An end-to-end Python computer vision and custom PyTorch CNN pipeline for plant leaf disease classification (95.15% accuracy on 1,442 unseen images, zero data leakage). Features 9 custom geometric/photometric augmentations, multicore CIE-LAB phenotyping with PlantCV, and self-contained checkpoint inference." data-lang-fr="Un pipeline complet de vision par ordinateur et de CNN PyTorch sur mesure en Python pour classifier les maladies foliaires (95,15 % de précision sur 1 442 images inédites, zéro fuite de données). Inclut 9 augmentations géométriques/photométriques maison, un phénotypage CIE-LAB multicœur avec PlantCV et une inférence autonome.">An end-to-end Python computer vision and custom PyTorch CNN pipeline for plant leaf disease classification (95.15% accuracy on 1,442 unseen images, zero data leakage). Features 9 custom geometric/photometric augmentations, multicore CIE-LAB phenotyping with PlantCV, and self-contained checkpoint inference.</p>
+					<p><strong>Tech:</strong> Python 3.12, PyTorch (CNN), PlantCV, OpenCV, NumPy, Pillow, Matplotlib</p>
+				</article>
+				<article class="col-6 col-12-xsmall work-item">
 					<a href="#" class="image fit thumb" onclick="openGallery('combolens', 0); return false;">
 						<img src="media/thumbs/combolens.jpg" alt="ComboLens" />
 					</a>
@@ -274,6 +283,14 @@
 
 	<script>
 		var galleries = {
+			'leaffliction': [
+				{ type: 'image', src: 'media/fulls/leaf/transformation.png', caption: 'Leaffliction — CIE-LAB Leaf Segmentation & Disease Phenotyping (PlantCV)' },
+				{ type: 'image', src: 'media/fulls/leaf/result.png', caption: 'Leaffliction — Zero-Leakage Validation Benchmark (95.15% on 1,442 Unseen Images)' },
+				{ type: 'image', src: 'media/fulls/leaf/augmentation.png', caption: 'Leaffliction — 9 Custom Geometric & Photometric Augmentations' },
+				{ type: 'image', src: 'media/fulls/leaf/distribution1.png', caption: 'Leaffliction — Raw Imbalanced Dataset Distribution (Apple & Grape)' },
+				{ type: 'image', src: 'media/fulls/leaf/distribution2.png', caption: 'Leaffliction — Balanced Dataset Distribution (25% per Class After Augmentation)' },
+				{ type: 'image', src: 'media/fulls/leaf/transformation_data.png', caption: 'Leaffliction — 9-Channel Masked Leaf Color Histogram (BGR / HSV / LAB)' }
+			],
 			'combolens': [
 				{ type: 'image', src: 'media/fulls/combolens/01_live_overlay.jpg', caption: 'ComboLens — Live Floating Overlay, Smooth Gradient Route & Top-5 Segmented Result Card' },
 				{ type: 'image', src: 'media/fulls/combolens/02_radial_wheel_editor.jpg', caption: 'ComboLens — Custom Board Editor with 10-Sector Pie Radial Wheel & Segmented Palette' },
